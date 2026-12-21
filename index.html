@@ -4,40 +4,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Portfolio | Priyanshu</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Newsreader:wght@400;600&display=swap">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <div class="wrap">
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#learning">Learning</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#hobbies">Hobbies</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <section id="boy">
+                <h1><span>PRIYANSHU</span></h1>
+            </section>
+        </header>
 
-<div>
-    <h1> THE BANK </h1>
-    <h3> Deposit or withdraw money </h3>
-</div>
-<form method="get" >
-    <div>
-        <label for="acc">Account no. -  </label>
-        <input type="text" id="acc" name="acc" placeholder="Account number" required>
-        <br>
-        <h2> Beware of the fruads and scams </h2>
-    </div>
-    <br>
-    <div>
-        <label for="amount">Amount - </label>
-        <input type="number" id="amount" name="amount" placeholder="withdraw Amount" min="0">
-    </div>
-    <br>
-    <div>
-        <input type="submit" value="submit">
-    </div><br>
-    <div>
-        <label for="1"> satisfied </label>
-        <input type="radio" id="1" name="level" >
-        <br>
-        <label for="2">could be better </label>
-        <input type="radio" id="2" name="level" >
-    </div>
-</form>
+        <main>
+            <section id="about">
+                <h2>About me</h2>
+                <img src="images/image_b032abe.jpg" alt="Portrait of Priyanshu" width="250">
+                <p>I am Priyanshu, a student pursuing a BS degree in Data Science and Applications at the Indian Institute of Technology Madras.</p>
+                <p>Alongside my degree, I am learning frontend. This is my first portfolio project and I am looking forward to improving it further.</p>
+            </section>
 
+            <section id="learning">
+                <h2>What I’m learning</h2>
+                <p>Web development</p>
+                <ul class="boxes">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+                <p>In my degree program</p>
+                <ul class="boxes">
+                    <li>Mathematics</li>
+                    <li>English</li>
+                    <li>Statistics</li>
+                    <li>Computational thinking</li>
+                </ul>
+            </section>
+
+            <section id="education">
+                <h2>Education</h2>
+                <ul>
+                    <li>
+                        <h3>BS in Data Science and Applications</h3>
+                        <p>IIT Madras (in progress)</p>
+                    </li>
+                    <li>
+                        <h3>Class 12: Sarvodaya Vidyalaya</h3>
+                        <p>65% in science (PCM) stream</p>
+                    </li>
+                    <li>
+                        <h3>Class 10: Lions Vidya Mandir</h3>
+                        <p>80%</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="projects">
+                <h2>Projects</h2>
+                <article>
+                    <h3>This portfolio</h3>
+                    <p>My first portfolio project, written in HTML and CSS. It has a simple, responsive design. I will keep improving it and I am open to suggestions.</p>
+                </article>
+            </section>
+
+            <section id="hobbies">
+                <h2>Apart from studies</h2>
+                <ul class="boxes">
+                    <li>Athletics</li>
+                    <li>Reading fiction</li>
+                    <li>Art and crafts</li>
+                    <li>Travelling</li>
+                    <li>Cooking</li>
+                </ul>
+            </section>
+
+            <section id="contact">
+                <h2>Get in touch</h2>
+                <ul class="boxes">
+                    <li><a href="mailto:oblivion9918@gmail.com">Email me</a></li>
+                    <li><a href="https://linkedin.com/in/priyanshu" target="_blank">LinkedIn</a></li>
+                    <li><a href="https://github.com/hashbrown9918" target="_blank">GitHub</a></li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; The sole purpose of this portfolio is to showcase my skills and projects. Priyanshu</p>
+        </footer>
+    </div>
 </body>
 
 </html>
