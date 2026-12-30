@@ -51,6 +51,7 @@ h2 {
 
 /* Navigation bar */
 nav ul {
+
     display: flex;
     flex-wrap: wrap;
     justify-content:center;
